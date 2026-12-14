@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "debug": "concurrently --raw --kill-others \"vite\" \"vue-tsc --build --force --watch\"",
+    "dev": "pwsh scripts/dev.ps1",
     "build": "npm run type-check && vite build --mode production",
     "type-check": "vue-tsc --build --force"
   },
@@ -28,12 +28,10 @@
     "@vitejs/plugin-vue": "^5.2.1",
     "@vue/eslint-config-typescript": "^14.5.0",
     "@vue/tsconfig": "^0.7.0",
-    "concurrently": "^9.1.0",
     "eslint": "^9.16.0",
     "eslint-plugin-vue": "^10.11.1",
-    "npm-run-all2": "^7.0.1",
     "typescript": "5.6.3",
     "vite": "^6.4.2",
-    "vue-tsc": "2.1.10"
+    "vue-tsc": "3.4.1"
   }
 }

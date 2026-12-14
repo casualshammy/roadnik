@@ -49,13 +49,13 @@
 		</ItemGroup>
 
 		<ItemGroup>
-				<PackageReference Include="Ax.Fw.Log" Version="16.0.306" />
-				<PackageReference Include="CommunityToolkit.Maui" Version="15.0.0" />
-				<PackageReference Include="Microsoft.Maui.Controls" Version="10.0.90" />
-				<PackageReference Include="Microsoft.Maui.Controls.Compatibility" Version="10.0.90" />
+				<PackageReference Include="Ax.Fw.Log" Version="16.0.310" />
+				<PackageReference Include="CommunityToolkit.Maui" Version="16.0.0" />
+				<PackageReference Include="Microsoft.Maui.Controls" Version="10.0.130" />
+				<PackageReference Include="Microsoft.Maui.Controls.Compatibility" Version="10.0.130" />
 				<PackageReference Include="Oscore.Maui.Android.InAppUpdates" Version="1.5.1" />
-				<PackageReference Include="Plugin.BLE" Version="3.2.1" />
-				<PackageReference Include="QRCoder" Version="1.8.0" />
+				<PackageReference Include="Plugin.BLE" Version="3.3.0" />
+				<PackageReference Include="QRCoder" Version="1.9.0" />
 
 				<PackageReference Include="Xamarin.Firebase.Iid" Version="[121.1.0]" />
 				<PackageReference Include="Xamarin.Firebase.Messaging" Version="[122.0.0]" />
